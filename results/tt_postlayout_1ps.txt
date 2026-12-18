@@ -1,0 +1,19 @@
+TT, 27 C, 1.8 V, tran 1p 200n uic, extracted layout, capacitance only (printed ngspice measurements)
+i_standby           =  3.225723e-10 from=  6.200000e-08 to=  6.800050e-08
+p_standby           =  5.806302e-10 from=  6.200000e-08 to=  6.800050e-08
+p_avg               =  1.360210e-05 from=  1.000000e-09 to=  2.000000e-07
+i_peak_a            =  2.392657e-04 at=  5.010000e-08
+i_peak_b            =  2.392728e-04 at=  1.501000e-07
+i_drv               =  3.521388e-04 at=  1.105650e-08
+e_write0            =  6.96735e-13 from=  2.00000e-08 to=  6.00000e-08
+e_read0             =  6.64678e-13 from=  7.00000e-08 to=  1.10000e-07
+e_write1            =  6.97403e-13 from=  1.20000e-07 to=  1.60000e-07
+e_read1             =  6.64690e-13 from=  1.70000e-07 to=  2.00000e-07
+t_write0            =  6.255311e-11 targ=  2.011255e-08 trig=  2.005000e-08
+t_write1            =  6.245793e-11 targ=  1.201125e-07 trig=  1.200500e-07
+t_read0             =  7.306848e-11 targ=  7.012307e-08 trig=  7.005000e-08
+t_read1             =  7.302633e-11 targ=  1.701230e-07 trig=  1.700500e-07
+q_after_w0          =  1.015659e-07
+q_after_r0          =  1.015005e-07
+q_after_w1          =  1.800000e+00
+q_after_r1          =  1.800000e+00

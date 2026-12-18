@@ -1,0 +1,31 @@
+* SPICE3 file created from sram6t_Cell.ext - technology: sky130A
+
+.subckt sram6t_Cell VDD VSS WL QB Q BL BLB
+X0 VSS QB Q VSS sky130_fd_pr__nfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=0.15
+X1 VDD QB Q VDD sky130_fd_pr__pfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+X2 QB Q VSS VSS sky130_fd_pr__nfet_01v8 ad=0.87 pd=7.16 as=1.16 ps=9.16 w=2 l=0.15
+X3 Q WL BL VSS sky130_fd_pr__nfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+X4 BLB WL QB VSS sky130_fd_pr__nfet_01v8 ad=0.29 pd=2.58 as=0 ps=0 w=1 l=0.15
+X5 QB Q VDD VDD sky130_fd_pr__pfet_01v8 ad=0.29 pd=2.58 as=0.58 ps=5.16 w=1 l=0.15
+C0 BL WL 0.05151f
+C1 BL BLB 0.02161f
+C2 BL VDD 0.01546f
+C3 BL Q 0.17942f
+C4 BL QB 0.03891f
+C5 WL BLB 0.05979f
+C6 WL VDD 0.0037f
+C7 WL Q 0.3032f
+C8 WL QB 0.15342f
+C9 BLB VDD 0.01315f
+C10 BLB Q 0.00369f
+C11 BLB QB 0.23737f
+C12 VDD Q 0.34247f
+C13 VDD QB 0.36625f
+C14 Q QB 0.64624f
+C15 QB VSS 1.25533f
+C16 Q VSS 1.14228f
+C17 VDD VSS 1.1823f
+C18 BLB VSS 0.69964f
+C19 WL VSS 1.07663f
+C20 BL VSS 0.71856f
+.ends

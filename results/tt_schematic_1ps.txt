@@ -1,0 +1,10 @@
+TT, 27 C, 1.8 V, tran 1p 200n uic, schematic (printed ngspice measurements)
+t_write0            =  4.899345e-11 targ=  2.009899e-08 trig=  2.005000e-08
+t_write1            =  4.899345e-11 targ=  1.200990e-07 trig=  1.200500e-07
+t_read0             =  7.289600e-11 targ=  7.012290e-08 trig=  7.005000e-08
+t_read1             =  7.289600e-11 targ=  1.701229e-07 trig=  1.700500e-07
+i_standby           =  3.225729e-10
+p_standby           =  5.806312e-10
+p_avg               =  1.339307e-05
+e_write0            =  6.81635e-13
+e_read0             =  6.60032e-13

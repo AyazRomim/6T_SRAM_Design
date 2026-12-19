@@ -87,9 +87,9 @@ Read SNM rises with width, but each extra micrometre buys less. 2.0 µm (beta = 
 |---|---|---|
 | ![](Screenshots/butterfly_w1.0.png) | ![](Screenshots/butterfly_w2.0.png) | ![](Screenshots/butterfly_w2.5.png) |
 
-| W = 3.0 µm | RSNM versus width |
-|---|---|
-| ![](Screenshots/butterfly_w3.0.png) | ![](Screenshots/rsnm_vs_width.png) |
+| W = 3.0 µm | W = 4.0 µm | RSNM versus width |
+|---|---|---|
+| ![](Screenshots/butterfly_w3.0.png) | ![](Screenshots/butterfly_w4.0.png) | ![](Screenshots/rsnm_vs_width.png) |
 
 ![RSNM test circuit](Screenshots/rsnm_test_circuit.png)
 
@@ -200,10 +200,14 @@ Capacitance-only extraction (21 capacitors): wire resistance was not extracted, 
 Tools: xschem, ngspice, GAW, Magic, Netgen, Python 3 with numpy and matplotlib, and the SkyWater SKY130A PDK (not included). Record your versions here:
 
 ```
+Ubuntu 24.04.5 LTS (WSL2)
 xschem 3.4.4
-ngspice -42
-magic -8.3.709.
-python3 -3.12.0
+ngspice 42
+GAW 20220315
+Magic 8.3.709
+Netgen 1.5.133
+SKY130A PDK 1e3554706ddbb2529193bdabbc7128296f3cb44a (2026.10.01)
+Python 3.12.0, numpy 2.5.5, matplotlib 3.11.2 (RSNM script, run on Windows)
 ```
 
 1. **Simulation:** in xschem, netlist the testbench, set the corner on the `.lib` line, `.param VDD`, `.temp` and `set half` (VDD/2), then in ngspice `source` the netlist. Transient: `.tran 1p 200n uic`.

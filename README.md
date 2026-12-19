@@ -89,7 +89,7 @@ Read SNM rises with width, but each extra micrometre buys less. 2.0 µm (beta = 
 
 | W = 3.0 µm | W = 4.0 µm | RSNM versus width |
 |---|---|---|
-| ![](Screenshots/butterfly_w3.0.png) | ![](Screenshots/butterfly_w4.0.png) | ![](Screenshots/rsnm_vs_width.png) |
+| ![](Screenshots/butterfly_w3.0.png) | ![](Screenshots/rsnm_butterfly_w4.0.png) | ![](Screenshots/rsnm_vs_width.png) |
 
 ![RSNM test circuit](Screenshots/rsnm_test_circuit.png)
 

@@ -200,10 +200,10 @@ Capacitance-only extraction (21 capacitors): wire resistance was not extracted, 
 Tools: xschem, ngspice, GAW, Magic, Netgen, Python 3 with numpy and matplotlib, and the SkyWater SKY130A PDK (not included). Record your versions here:
 
 ```
-xschem --version | head -1
-ngspice --version | head -2
-magic --version
-python3 --version
+xschem 3.4.4
+ngspice -42
+magic -8.3.709.
+python3 -3.12.0
 ```
 
 1. **Simulation:** in xschem, netlist the testbench, set the corner on the `.lib` line, `.param VDD`, `.temp` and `set half` (VDD/2), then in ngspice `source` the netlist. Transient: `.tran 1p 200n uic`.
